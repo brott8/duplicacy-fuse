@@ -1,5 +1,8 @@
 module gitlab.com/andrewheberle/duplicacy-fuse/dpfs
 
+// The original module is unavailable; this substitutes the API used by go-dropbox's tests.
+replace github.com/segmentio/go-env v1.1.0 => github.com/lindenlab/env v0.4.8
+
 go 1.26.0
 
 require (
