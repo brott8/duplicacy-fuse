@@ -62,8 +62,8 @@ github.com/geoffgarside/ber v1.1.0 h1:qTmFG4jJbwiSzSXoNJeHcOprVzZ8Ulde2Rrrifu5U9
 github.com/geoffgarside/ber v1.1.0/go.mod h1:jVPKeCbj6MvQZhwLYsGwaGI52oUorHoHKNecGT85ZCc=
 github.com/gilbertchen/azure-sdk-for-go v14.1.2-0.20180323033227-8fd4663cab7c+incompatible h1:2fZxTUw5D9uGWnYTsU/obVavn+1qTF+TsVok3U8uN2Q=
 github.com/gilbertchen/azure-sdk-for-go v14.1.2-0.20180323033227-8fd4663cab7c+incompatible/go.mod h1:qsVRCpBUm2l0eMUeI9wZ47yzra2+lv2YkGhMZpzBVUc=
-github.com/gilbertchen/duplicacy v1.2.6-0.20261023011702-c8530c4d0fd4 h1:p/Zm4CSpLDU3fnq7FSkVHAgO2/PCU0WD0/N3sPJ7eIg=
-github.com/gilbertchen/duplicacy v1.2.6-0.20261023011702-c8530c4d0fd4/go.mod h1:nv/NAztcgLN2TjMaHCus0uIwPWAY7vf1rv6fHf5xplg=
+github.com/gilbertchen/duplicacy v1.2.6-0.20261117144302-5a5c9621bfb8 h1:jqEm7kzDiwRnu9VlsZd2coEdfrEHiGxfNgSLD1/fEH8=
+github.com/gilbertchen/duplicacy v1.2.6-0.20261117144302-5a5c9621bfb8/go.mod h1:TOh70bUJMJ35AOLLnWGakyO+nhG1lMP2ZHYIhabLjOw=
 github.com/gilbertchen/go-dropbox v0.0.0-20230321030224-087ef8db1916 h1:7VpJiGwW51MB7yJ5e27Ar/ej8Yu7WuU2SEo409qPoNs=
 github.com/gilbertchen/go-dropbox v0.0.0-20230321030224-087ef8db1916/go.mod h1:85+2CRHC/klHy4vEM+TYtbhDo2wMjPa4JNdVzUHsDIk=
 github.com/gilbertchen/go-ole v1.2.0 h1:ay65uwxo6w8UVOxN0+fuCqUXGaXxbmkGs5m4uY6e1Zw=

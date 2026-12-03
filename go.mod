@@ -8,7 +8,7 @@ replace github.com/segmentio/go-env v1.1.0 => github.com/lindenlab/env v0.4.8
 go 1.26.0
 
 require (
-	github.com/gilbertchen/duplicacy v1.2.6-0.20261023011702-c8530c4d0fd4
+	github.com/gilbertchen/duplicacy v1.2.6-0.20261117144302-5a5c9621bfb8
 	github.com/winfsp/cgofuse v1.6.0
 	gitlab.com/andrewheberle/duplicacy-fuse/dpfs v0.0.0-00010101000000-000000000000
 )
